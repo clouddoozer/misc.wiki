@@ -1,4 +1,4 @@
-# Open-WebUI
+# Open WebUI
 
 This guide provides the steps to deploy Open-WebUI as docker containers with bundled Ollama
 

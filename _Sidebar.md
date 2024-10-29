@@ -1,3 +1,3 @@
-This is the sidebar for navigation
+### [Home](./home)
 
-[Open WebUI](./open-webui)
+#### [Open WebUI](./open-webui)
