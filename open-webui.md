@@ -2,8 +2,6 @@
 
 This guide provides the steps to deploy Open-WebUI as docker containers with bundled Ollama
 
-[TOC]
-
 ## Install Open WebUI on Windows 
 
 1. Install and enable WSL - [Set up a WSL development environment](https://learn.microsoft.com/en-us/windows/wsl/setup/environment)
